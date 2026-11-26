@@ -14,6 +14,11 @@ Vanaf 0.6.14 gebruikt de gewone live-Boordtool deze repository voor de
 updatecontrole en download. Een werkende Funnel is daarvoor niet nodig.
 De bestaande scheepskoppeling blijft nodig voor meetverzending naar de hoofdserver.
 
+Versie 0.6.15 gebruikt de Windows-certificaatcontrole voor deze verbinding.
+Bij `CERTIFICATE_VERIFY_FAILED` in 0.6.14: sluit de Boordtool normaal af en
+open de nieuwste exe eenmalig. Kies daarna in Updates **Nu controleren**.
+Certificaat- en hostnaamcontrole blijven ingeschakeld.
+
 Iedere release bevat:
 
 - `SKIPDEPTH-Boordtool.exe`: het zelfstandige programma;
